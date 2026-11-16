@@ -1,0 +1,10 @@
+{
+  "name": "Audio Level Strip Chart Recorder",
+  "icon": "\ud83d\udcc8",
+  "group": "Test & Measurement",
+  "subGroup": "Audio Scopes",
+  "description": "Rolling time-history strip chart recorder plotting audio dBFS levels over adjustable time windows.",
+  "app": "APK:Softapps/TEST/TEST.AUDIO.LevelRecorder/index.html",
+  "topic": "APK.audio/Test/LevelRecorder",
+  "autostart": false
+}
