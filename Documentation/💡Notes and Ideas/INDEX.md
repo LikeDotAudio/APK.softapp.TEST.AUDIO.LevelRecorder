@@ -1,5 +1,7 @@
 # Notes & Ideas: Audio Level Strip Chart Recorder
 
 <!-- wiki:index -->
-_Nothing filed here yet._
+| Page | What |
+|---|---|
+| [DEVELOPMENT-IDEAS.md](DEVELOPMENT-IDEAS.md) | Development ideas: TEST.AUDIO.LevelRecorder |
 <!-- /wiki:index -->
